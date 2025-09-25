@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #e5e5e5;
+  background: linear-gradient(135deg, #434b55 60%, #b6c8e5 100%);
+}
+
+.dashboard-container {
+  width: 80vw;
+  max-width: 950px;
+  min-width: 350px;
+  margin: 100px auto 0 auto; 
+  background: rgba(10, 20, 35, 0.94);
+  border-radius: 26px;
+  box-shadow: 0 8px 50px 0 #2979ffa4, 0 0px 0px 1px #2979ff;
+  padding: 35px 36px 22px 36px;
+  position: relative;
+}
+
+header h1 {
+  font-size: 2.25rem;
+  margin-bottom: 0.2em;
+  font-weight: 700;
+  text-align: center;
+
+}
+header h2 {
+  color: #42a5f5;
+  font-size: 1.42rem;
+  font-weight: 600;
+  margin-bottom: 1em;
+}
+
+.platform-filters {
+  margin-bottom: 28px;
+}
+.platform-filters button {
+  margin: 0 8px 0 0;
+  padding: 8px 26px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  outline: none;
+  border-width: 2px;
+  border-style: solid;
+  color: #fff;
+}
+
+.platform-filters button[data-platform="instagram"] {
+  background: linear-gradient(to bottom, #ee2a7b 40%, #fccc63 80%, #4f5bd5 100%);
+  border-color: #ee2a7b;
+}
+.platform-filters button[data-platform="instagram"].active,
+.platform-filters button[data-platform="instagram"]:hover {
+  background: linear-gradient(to bottom, #ee2a7b 50%, #fccc63 90%, #4f5bd5 100%);
+  border-color: #ee2a7b;
+}
+
+.platform-filters button[data-platform="youtube"] {
+  background: linear-gradient(to bottom, #ff0000 10%, #cc0000 100%);
+  border-color: #ff0000;
+}
+.platform-filters button[data-platform="youtube"].active,
+.platform-filters button[data-platform="youtube"]:hover {
+  background: linear-gradient(to bottom, #ff3333 0%, #cc0000 100%);
+  border-color: #ff0000;
+}
+
+.platform-filters button[data-platform="google"] {
+  background: linear-gradient(to bottom, #4285f4 20%, #2a56c6 90%);
+  border-color: #4285f4;
+}
+.platform-filters button[data-platform="google"].active,
+.platform-filters button[data-platform="google"]:hover {
+  background: linear-gradient(to bottom, #5a7ffb 10%, #2a56c6 100%);
+  border-color: #4285f4;
+}
+
+.platform-filters button[data-platform="twitter"] {
+  background: linear-gradient(to bottom, #1da1f2 10%, #0d8ddb 100%);
+  border-color: #1da1f2;
+}
+.platform-filters button[data-platform="twitter"].active,
+.platform-filters button[data-platform="twitter"]:hover {
+  background: linear-gradient(to bottom, #35b1f7 0%, #0d8ddb 100%);
+  border-color: #1da1f2;
+}
+
+.trend-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-bottom: 24px;
+}
+
+.trend-card {
+  background: rgba(20, 35, 50, 0.98);
+  border-radius: 20px;
+  box-shadow: 0 2px 14px #2979ffa0;
+  padding: 22px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.trend-title {
+  font-size: 1.14rem;
+  color: #2979ff;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.trend-meta {
+  font-size: 1.02rem;
+  color: #42a5f5;
+  margin-bottom: 7px;
+}
+
+.trend-sentiment {
+  font-size: 1.03rem;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+.trend-sentiment.positive { color: #2979ff; }
+.trend-sentiment.negative { color: #ff4e4e; }
+.trend-sentiment.neutral  { color: #29b6f6; }
+
+.trend-category {
+  font-size: 1.04rem;
+  color: #42a5f5;
+  margin-bottom: 10px;
+}
+
+.ai-summary {
+  background: #0b3b61;
+  color: #baffc2;
+  border-radius: 10px;
+  font-size: 0.98rem;
+  padding: 10px 13px;
+  margin-top: 14px;
+  font-style: italic;
+}
+
+footer {
+  text-align: center;
+  color: #2979ff;
+  font-size: 1em;
+}
